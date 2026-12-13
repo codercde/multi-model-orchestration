@@ -1,7 +1,8 @@
 # Council Dispatcher
 
 > **Author:** Codinzhub  
-> **Developed by:** Coder Coder
+> **Developed by:** Coder Coder  
+> **Repository:** https://github.com/codercde/multi-model-orchestration
 
 A modular three-tier multi-model orchestration system for handling large, parallelizable workloads. Instead of relying on a single model pass, **Council Dispatcher** separates strategic review, control-plane coordination, and stateless parallel execution.
 
